@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+body, p, ul, li, button {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+form {
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    flex-direction: column;
+}
+header {
+    background: #333;
+    color: #ffffff;
+    padding-top: 30px;
+    min-height: 70px;
+    border-bottom: #333 3px solid;
+}
+main {
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    flex-direction: column; 
+}
+
+header a {
+    color: #ffffff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 16px;
+}
+
+header a:hover {
+    color: #0073e6;
+}
+
+header ul {
+    padding: 0;
+    list-style: none;
+}
+
+header li {
+    float: left;
+    display: inline;
+    padding: 0 20px;
+}
+
+header h1 {
+    float: left;
+}
+
+header nav {
+    float: right;
+    margin-top: 10px;
+}
+
+/* Kontener formularza */
+form {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Cień dla bardziej dopracowanego wyglądu */
+    width: 400px; /* Ograniczenie szerokości formularza dla lepszej czytelności */
+    display: flex;
+    flex-direction: column;
+    gap: 50px; /* Odstępy między polami */
+    margin-top: 100px; /* Zapobieganie nachodzeniu na nagłówek */
+}
+
+/* Nagłówki w formularzu */
+form h2 {
+    margin-bottom: 20px;
+    color: #333;
+    text-align: center; /* Wyśrodkowanie tytułu formularza */
+    font-size: 1.5rem;
+}
+
+/* Etykiety i pola wejściowe formularza */
+form label {
+    font-weight: bold;
+    color: #555;
+}
+
+form input, form textarea, form select {
+    width: 100%; /* Pola pełnej szerokości */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+form input[type="file"] {
+    padding: 0;
+    font-size: 14px;
+}
+
+/* Przycisk wysyłania */
+form button {
+    background-color: #f6b511;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background-color: #d79d0e;
+}
+footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    position: relative;
+    width: 100%;
+    bottom: 0;
+    margin-top: auto;
+    padding: 20px; /* Zwiększenie wysokości przez dodanie wypełnienia */
+    font-size: 16px; /* Powiększenie tekstu */
+    border-top: 2px solid #555; /* Opcjonalne, dodanie górnej ramki */
+}
+
+
+.opis {
+    font-family: initial, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+/* Projekt responsywny */
+@media (max-width: 768px) {
+    form {
+        width: 90%; /* Dostosowanie szerokości formularza dla mniejszych ekranów */
+        padding: 20px;
+    }
+
+    header ul {
+        flex-direction: column;
+        gap: 10px; /* Dodanie odstępów między linkami */
+    }
+}

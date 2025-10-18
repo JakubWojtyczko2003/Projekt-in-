@@ -1,0 +1,135 @@
+/* Ogólne ustawienia */
+body, p, ul, li, button {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+    padding: 20px;
+}
+
+.container {
+    width: 90%;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+/* Header */
+header {
+    width: 100%;
+    background: #333;
+    color: #ffffff;
+    padding-top: 30px;
+    min-height: 70px;
+    border-bottom: #333 3px solid;
+}
+
+header a {
+    color: #ffffff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 16px;
+}
+
+header a:hover {
+    color: #0073e6;
+}
+
+header ul {
+    padding: 0;
+    list-style: none;
+}
+
+header li {
+    float: left;
+    display: inline;
+    padding: 0 20px;
+}
+
+header h1 {
+    float: left;
+}
+
+header nav {
+    float: right;
+    margin-top: 10px;
+}
+
+/* Styl tabelki */
+.tabelka-zgloszenia {
+    margin: 20px auto; /* Wyśrodkowanie tabelki */
+    width: 90%; /* Szerokość tabelki */
+    max-width: 1200px; /* Maksymalna szerokość */
+    border-radius: 10px; /* Zaokrąglone rogi */
+    overflow: hidden; /* Ukrycie elementów wychodzących poza tabelkę */
+    background: #fff; /* Białe tło */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtelny cień */
+}
+
+/* Tabela */
+table {
+    width: 100%; /* Tabelka zajmuje całą szerokość kontenera */
+    border-collapse: collapse; /* Usunięcie podwójnych linii */
+    text-align: left; /* Wyrównanie tekstu do lewej */
+    font-family: Arial, sans-serif; /* Czcionka */
+}
+
+/* Nagłówki tabelki */
+th {
+    background-color: #333; /* Tło nagłówków */
+    color: white; /* Biały tekst */
+    padding: 10px; /* Wewnętrzne odstępy */
+    text-transform: uppercase; /* Wielkie litery */
+}
+
+/* Wiersze tabelki */
+td {
+    padding: 10px; /* Wewnętrzne odstępy */
+    border: 1px solid #ddd; /* Linie między komórkami */
+}
+
+/* Naprzemienne kolory wierszy */
+tr:nth-child(even) {
+    background-color: #f9f9f9; /* Jasnoszary kolor */
+}
+
+tr:hover {
+    background-color: #f1f1f1; /* Kolor na hover */
+}
+
+/* Styl dla linków w tabelce */
+td a {
+    color: #007bff; /* Kolor linku */
+    text-decoration: none; /* Bez podkreślenia */
+    font-weight: bold; /* Pogrubienie */
+}
+
+td a:hover {
+    text-decoration: underline; /* Podkreślenie na hover */
+}
+
+/* Tytuł sekcji tabelki */
+.tytul-zgloszenia {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    margin: 20px 0;
+}
+
+/* Stopka */
+footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+    position: relative;
+    width: 100%;
+    bottom: 0;
+    margin-top: auto; /* Sprawia, że stopka przesuwa się na dół */
+}

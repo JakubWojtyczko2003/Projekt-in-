@@ -1,0 +1,219 @@
+/* Ogólne ustawienia */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+    padding: 20px;
+}
+header {
+    display: flex;
+    justify-content: space-between; /* Rozstawienie elementów */
+    align-items: center; /* Wyśrodkowanie w pionie */
+    background: #333;
+    color: #ffffff;
+    padding: 15px 20px; /* Dodanie odstępów */
+    border-bottom: 3px solid #333;
+}
+
+header img {
+    height: 50px; /* Ustaw odpowiedni rozmiar loga */
+}
+
+header nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px; /* Odstęp między linkami */
+    margin: 0;
+}
+
+header nav ul li {
+    padding: 0;
+}
+
+header nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 16px;
+}
+
+header nav ul li a:hover {
+    color: #0073e6;
+}
+
+
+
+h1, h2 {
+    text-align: center;
+    color: #333;
+}
+
+/* Link do wylogowania */
+a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Formularz do filtrowania */
+form {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+label, select, button {
+    margin: 0 5px;
+}
+
+button {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Tabela */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+th {
+    background-color: #333;
+    color: #fff;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Kolory statusu */
+td:nth-child(4) {
+    font-weight: bold;
+}
+
+td:contains('Widoczne') {
+    color: green;
+}
+
+td:contains('Oczekujące') {
+    color: orange;
+}
+
+/* Sekcja komentarza */
+textarea {
+    width: 100%;
+    height: 60px;
+    padding: 8px;
+    resize: vertical;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+/* Styl przycisków akcji */
+button[type="submit"] {
+    margin-top: 5px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background-color: #218838;
+}
+
+/* Link do archiwum */
+p a {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #333;
+}
+/* Przyciski */
+.logout-button {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logout-button:hover {
+    background-color: #c82333;
+}
+h2 {
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+/* Kontener na przyciski w prawym górnym rogu */
+.top-buttons {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    gap: 10px; /* Odstęp między przyciskami */
+}
+
+.przycisk-zgloszen {
+    background-color: #218838;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    display: inline-block;
+}
+.przycisk-wylogowania {
+    background-color: #a72413;
+    color: white;
+    padding: 10px 15px;
+    padding-bottom: -10px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    display: inline-block;
+}
+

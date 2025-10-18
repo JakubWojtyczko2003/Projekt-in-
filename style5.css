@@ -1,0 +1,230 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+/* Resetowanie stylów */
+body, p, ul, li, button {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1, h2, h3 {
+    font-family: initial; /* Pozostawia domyślną czcionkę */
+}
+
+/* Tylko dla nagłówków w kartach i sekcji */
+.info h2, .info-cards .card h3 {
+    font-family: 'Inter', sans-serif; /* Czcionka Inter */
+    font-weight: 700; /* Pogrubiona czcionka */
+}
+
+.body-glowna {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 90%;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+header {
+    background: #333;
+    color: #ffffff;
+    padding-top: 30px;
+    min-height: 70px;
+    border-bottom: #333 3px solid;
+}
+
+header a {
+    color: #ffffff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 16px;
+}
+
+header a:hover {
+    color: #0073e6;
+}
+
+header ul {
+    padding: 0;
+    list-style: none;
+}
+
+header li {
+    float: left;
+    display: inline;
+    padding: 0 20px;
+}
+
+header h1 {
+    float: left;
+}
+
+header nav {
+    float: right;
+    margin-top: 10px;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.hero-content h1 span {
+    color: #f4c042;
+    font-size: 64px;
+}
+
+.hero-content p {
+    margin-bottom: 20px;
+    font-size: 16px;
+    color: #555;
+}
+
+.hero-contentb {
+    text-decoration: none; 
+    color: white; 
+    background-color: #333;
+    padding: 10px 20px; 
+    border-radius: 5px; 
+    font-size: 16px;
+    font-weight: bold;
+    display: inline-block; 
+    text-align: center;
+}
+
+.hero-contentb:hover {
+    background-color: #f4c042; 
+    color: #333; 
+}
+
+.hero-image {
+    width: 50%;
+    max-width: 400px;
+    height: 400px;
+}
+
+/* Info Section */
+.info {
+    text-align: center;
+    padding: 50px 20px;
+    background: #f9f9f9;
+}
+
+.info h2 {
+    margin-bottom: 40px;
+    font-size: 28px;
+}
+
+.info-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.card {
+    background: #fff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    max-width: 300px;
+    flex: 1; /* Wszystkie karty zajmują równą szerokość */
+    display: flex;
+    flex-direction: column; /* Zapewnienie, że treść układa się pionowo */
+    text-align: center;
+}
+
+.card h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+}
+.info-cards {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch; 
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+/* Lista w sekcji info */
+.info ul {
+    text-align: left;
+    list-style-type: disc;
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+.info ul li {
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #333;
+}
+.title .highlight {
+    color: #f4c042; /* Żółty kolor */
+    font-weight: 900; /* Mocne pogrubienie */
+}
+.card-icon {
+    display: block;
+    width: 50px; /* Rozmiar ikony */
+    height: auto;
+    margin: 0 auto 15px; /* Wyśrodkowanie i odstęp */
+}
+footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+    position: relative;
+    width: 100%;
+    bottom: 0;
+    margin-top: auto; /* Sprawia, że stopka przesuwa się na dół, jeśli zawartość jest mniejsza */
+}
+.white-dot {
+    display: inline-block; /* Wyrównanie w jednej linii z tekstem */
+    width: 12px; /* Rozmiar kropki */
+    height: 12px; /* Rozmiar kropki */
+    background-color: #f4c042; /* Kolor kropki */
+    border-radius: 50%; /* Zaokrąglenie, aby wyglądała jak kropka */
+    margin-left: 5px; /* Odstęp między kropką a tekstem */
+    text-decoration: none; /* Usunięcie podkreślenia linku */
+    vertical-align: middle; /* Wyrównanie kropki względem tekstu */
+}
+.white-dot:hover {
+    background-color: #ccc; /* Zmiana koloru na szary przy najechaniu */
+}
+
+
+
+
